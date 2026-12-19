@@ -1,0 +1,332 @@
+
+/* MAIN SECTION */
+
+.masterclass {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #030615;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 6%;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+
+.masterclass-container {
+    width: 100%;
+    max-width: 1120px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+/* LEFT SIDE */
+
+.masterclass-left {
+    width: 100%;
+    max-width: 490px;
+}
+
+/* LABEL */
+
+.masterclass-label {
+    display: inline-block;
+
+    padding: 9px 16px;
+    border: 1px solid #49303c;
+    border-radius: 30px;
+
+    color: #d84d43;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* HEADING */
+
+.masterclass-left h1 {
+    font-size: 46px;
+    line-height: 1.02;
+    font-weight: 750;
+
+    margin: 38px 0 28px;
+    color: #f8f9ff;
+}
+
+.masterclass-left h1 span {
+    color: #d94b3d;
+}
+
+/* DESCRIPTION */
+
+.masterclass-description {
+    color: #a1a9bd;
+    font-size: 18px;
+    line-height: 1.6;
+
+    max-width: 470px;
+    margin-bottom: 48px;
+}
+
+/* BENEFITS */
+
+.masterclass-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding-bottom: 5px;
+    border-bottom: 1px solid #20283a;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.check-icon {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #d94b3d;
+    color: white;
+    border-radius: 50%;
+    
+}
+
+.benefit-item p {
+    color: #f0f1f6;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 600;
+
+    margin: 0;
+}
+
+/* BOTTOM STATS */
+
+.masterclass-stats {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+    margin-top: 38px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.stat-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #9ba8be;
+    background-color: #111c30;
+    border: 1px solid #29364b;
+    border-radius: 50%;
+    margin-bottom:20px;
+}
+
+.stat-item h4 {
+    font-size: 14px;
+    margin: 0 0 3px;
+    color: white;
+}
+
+.stat-item p {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin: 0;
+    color: #788399;
+}
+
+/* RIGHT FORM CARD */
+
+.masterclass-right {
+    width: 100%;
+    max-width: 530px;
+    min-height: 435px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #111a2d;
+    border: 1px solid #253148;
+    border-radius: 40px;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* BACKGROUND PLAY SHAPE */
+
+.form-play-shape {
+    position: absolute;
+    top: 45px;
+    right: 65px;
+
+    width: 0;
+    height: 0;
+
+    border-top: 75px solid transparent;
+    border-bottom: 75px solid transparent;
+    border-left: 115px solid rgba(35, 48, 73, 0.30);
+
+    pointer-events: none;
+}
+
+/* FORM CONTENT */
+
+.masterclass-form-content {
+    width: 78%;
+    position: relative;
+    z-index: 2;
+}
+
+.masterclass-form-content h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+
+    margin: 0 0 7px;
+}
+
+.masterclass-form-content > p {
+    font-size: 14px;
+    color: #9da8bd;
+
+    margin: 0 0 33px;
+}
+
+/* INPUTS */
+
+.masterclass-form-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.masterclass-form-content input {
+    width: 100%;
+    height: 53px;
+
+    box-sizing: border-box;
+    padding: 0 22px;
+
+    background-color: #0b1427;
+    border: 1px solid #26334b;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.masterclass-form-content input::placeholder {
+    color: #c0c7d5;
+}
+
+.masterclass-form-content input:focus {
+    border-color: #d94b3d;
+}
+
+/* SUBMIT BUTTON */
+
+.masterclass-form-content button {
+    width: 100%;
+    height: 53px;
+
+    margin-top: 20px;
+
+    background-color: #d94735;
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.masterclass-form-content button:hover {
+    background-color: #bd382b;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+    .masterclass-container {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .masterclass-left {
+        max-width: 650px;
+    }
+
+    .masterclass-right {
+        max-width: 650px;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .masterclass {
+        padding: 55px 20px;
+    }
+
+    .masterclass-left h1 {
+        font-size: 36px;
+    }
+
+    .masterclass-description {
+        font-size: 15px;
+    }
+
+    .masterclass-stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .masterclass-right {
+        min-height: 370px;
+        border-radius: 25px;
+    }
+
+    .masterclass-form-content {
+        width: 85%;
+    }
+
+    .masterclass-form-content h2 {
+        font-size: 21px;
+    }
+}

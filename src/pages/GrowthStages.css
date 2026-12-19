@@ -1,0 +1,407 @@
+
+/* MAIN SECTION */
+
+.growth-stages {
+    width: 100%;
+    padding: 65px 25px 60px;
+    box-sizing: border-box;
+    background: #f3eeea;
+    color: #202020;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADING */
+
+.growth-heading {
+    border: 0px solid;
+    background-color:  #f3eeea;
+    border-radius: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 19px;
+ 
+}
+
+.growth-label {
+    display: inline-block;
+    padding: 8px 17px;
+
+     
+    border: 1px solid #ddd;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #888;
+}
+
+.growth-heading h1 {
+    
+    margin: 25px 0;
+    font-size: 43px;
+    font-weight: 750;
+    line-height: 1.12;
+    letter-spacing: -1px;
+    color: #202020;
+    background: #f3eeea;
+}
+
+.growth-heading h1 span {
+    color: #c74337;
+   
+}
+
+.growth-heading > p {
+    max-width: 780px;
+    margin: 0 auto;
+   
+    color: #666;
+    font-size: 17px;
+    line-height: 1.6;
+   
+}
+
+/* TABS */
+
+.growth-tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    margin: 65px auto 45px;
+    flex-wrap: wrap;
+}
+
+.growth-tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 25px;
+
+    background: #fff;
+    border: 1px solid transparent;
+    border-radius: 13px;
+
+    color: #777;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.growth-tab:hover {
+    border-color: #d9d9d9;
+}
+
+.growth-tab.active-tab {
+    color: #222;
+    border: 1px solid #d5d5d5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
+
+.growth-tab.active-tab svg {
+    color: #222;
+}
+
+/* MAIN WHITE CARD */
+
+.growth-main-card {
+    width: 100%;
+    max-width: 1190px;
+    min-height: 420px;
+
+    margin: 0 auto;
+    padding: 60px 6%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+
+    background: white;
+    border: 1px solid #dedbd8;
+    border-radius: 40px;
+
+    box-sizing: border-box;
+}
+
+/* LEFT SIDE */
+
+.growth-left {
+    width: 100%;
+}
+
+.growth-title-row {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.growth-stage-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #c74337;
+    background: #fbf7f4;
+    border-radius: 12px;
+}
+
+.growth-title-row h2 {
+    font-size: 30px;
+    font-weight: 750;
+    color: #202020;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.growth-description {
+    margin: 13px 0 38px;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #888;
+}
+
+/* CHALLENGE BOX */
+
+.challenge-box {
+    width: 100%;
+    padding: 25px 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    background: #faf8f6;
+    border: 1px solid #e9e5e1;
+    border-radius: 23px;
+
+    box-sizing: border-box;
+}
+
+.challenge-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.challenge-dot {
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+
+    margin-top: 9px;
+
+    background: #d9d9d9;
+    border-radius: 50%;
+}
+
+.challenge-item p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* RIGHT SIDE */
+
+.growth-right {
+    width: 100%;
+    min-height: 330px;
+
+    padding: 45px;
+    box-sizing: border-box;
+
+    background: #fdfdfd;
+    border: 1px solid #e6e6e6;
+    border-radius: 30px;
+}
+
+.growth-right h4 {
+    font-size: 14px;
+    letter-spacing: 1.3px;
+    color: #858585;
+    margin: 0 0 35px;
+}
+
+/* BENEFITS */
+
+.growth-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+
+    padding-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.growth-benefit {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.growth-benefit svg {
+    color: #c74337;
+    flex-shrink: 0;
+    stroke-width: 2.5;
+}
+
+.growth-benefit p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* RESOURCE TAGS */
+
+.growth-resources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+.growth-resources span {
+    padding: 9px 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    font-size: 11px;
+    font-weight: 600;
+    color: #555;
+}
+
+/* BOTTOM CONTENT */
+
+.growth-bottom {
+    margin: 60px auto 0;
+    text-align: center;
+}
+
+.growth-bottom p {
+    font-size: 23px;
+    line-height: 1.5;
+    color: #85817d;
+}
+
+.growth-bottom strong {
+    color: #202020;
+}
+
+.growth-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    min-width: 295px;
+    padding: 17px 25px;
+
+    margin: 30px auto 0;
+
+    background: #202020;
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.growth-cta:hover {
+    background: #c74337;
+    transform: translateY(-3px);
+}
+
+.growth-cta span {
+    font-size: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .growth-main-card {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 40px;
+    }
+
+    .growth-right {
+        min-height: auto;
+    }
+
+    .growth-heading h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 550px) {
+    .growth-stages {
+        padding: 45px 16px;
+    }
+
+    .growth-heading h1 {
+        font-size: 30px;
+    }
+
+    .growth-heading > p {
+        font-size: 14px;
+    }
+
+    .growth-tabs {
+        gap: 9px;
+        margin: 40px auto 30px;
+    }
+
+    .growth-tab {
+        width: 100%;
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .growth-main-card {
+        padding: 25px 18px;
+        border-radius: 25px;
+    }
+
+    .growth-title-row h2 {
+        font-size: 22px;
+    }
+
+    .growth-description {
+        font-size: 15px;
+    }
+
+    .growth-right {
+        padding: 25px 18px;
+        border-radius: 22px;
+    }
+
+    .challenge-box {
+        padding: 22px 18px;
+    }
+
+    .growth-bottom p {
+        font-size: 19px;
+    }
+
+    .growth-cta {
+        min-width: 0;
+        width: 100%;
+    }
+}

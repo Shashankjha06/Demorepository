@@ -1,0 +1,28 @@
+.title-01 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title-02 {
+  color: #c0392b;
+}
+
+.os-layout {
+  display: grid;
+  grid-template-columns: 410px 1fr;
+  gap: 54px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  align-items: start;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .os-layout { grid-template-columns: 1fr; gap: 24px; }
+}
