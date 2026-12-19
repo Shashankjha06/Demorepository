@@ -1,84 +1,269 @@
+/* *{
+    background-color:rgb(250,247,244);
+} */
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+.first-box{
+  background-color:rgb(250,247,244);
 
-*,
-*::before,
-*::after {
+}
+.Frst-title{
+    color: black;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 1;
+    font-size: 70px;
+    padding-top: 80px;
+     /* background-color:rgb(250,247,244); */
+}
+#fstt-title2{
+    color: red;
+     font-weight: bolder;
+     letter-spacing: 2px;
+     line-height: 1;
+      /* background-color:rgb(250,247,244); */
+}
+
+.FrstP{
+    font-weight: normal;
+    font-size: 24px;
+    color: black;
+    text-align: center;
+    line-height:1;
+    padding-bottom:45px;
+     /* background-color:rgb(250,247,244); */
+   
+}
+.fst-buttn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 200px;
+    height: 55px;
+
+    margin: 0 auto;
+    margin-bottom: 0px;
+
+    background-color: #d94b3d;
+    color: white;
+    border: none;
+    border-radius: 20px;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+.fst-buttn:hover{
+
+    background-color: #a92925;
+    border-radius: 20px;
+    transform: translateY(-3px);
+    transition-delay: 2ms;
+
+}
+
+
+.sec-main2 {
+    background-color: rgb(255, 246, 245);
+    width: 100%;
+    min-height: 610px;
+    padding: 60px 11%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+
+.sec-main2-left {
+    width: 50%;
+    position: relative;
+}
+
+.scnd-title {
+    font-size:42px;
+    line-height: 1.12;
+    color: #171b2b;
+    font-weight: 750;
+    text-align: left;
+    margin: 0;
+}
+
+.scnd-title2 {
+    color: #c94b40;
+}
+
+.scnd-prgh1 {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #39343a;
+    margin-top: 10px;
+    text-align: left;
+}
+
+/* Analytics card */
+
+.analytics-card {
+    width: 285px;
+    min-height: 245px;
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top:10px;
+    position: relative;
+    box-shadow: 0 12px 35px rgba(190, 110, 100, 0.12);
+    transform: rotate(-2deg);
     box-sizing: border-box;
 }
 
-html,
-body {
-    width: 100%;
-    max-width: 100%;
+.analytics-card h3 {
+    font-size: 15px;
+    margin: 0 0 5px;
+    color: #202536;
+}
+
+.analytics-card small {
+    font-size: 9px;
+    color: #888895;
+}
+
+.cart-box {
+    position: absolute;
+    top: 20px;
+    right: -35px;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #00000015;
+    transform: rotate(7deg);
+}
+.cart-box:hover{
+    transform: translateZ(15px);
+}
+
+.cart-box h2 {
+    font-size: 22px;
+    margin: 5px 0 0;
+}
+
+.analytics-info {
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+}
+
+.analytics-info h1 {
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.analytics-bottom {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.analytics-bottom div {
+    background: #fafafa;
+    padding: 12px;
+    flex: 1;
+}
+
+.analytics-bottom h3 {
+    margin-top: 5px;
+}
+
+.traffic-box {
+    position: absolute;
+    bottom: 35px;
+    left: -20px;
+    background: #c9473b;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 10px;
+    transform: rotate(-5deg);
+    box-shadow: 0 5px 15px #00000020;
+     animation: moveBox 8s infinite;
+}
+
+.traffic-box h3 {
+    color: white;
+    margin-top: 5px;
+}
+.traffic-box:hover{
+        
+        animation-direction: alternate-reverse;
+}
+@keyframes moveBox {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(120px);
+    }
+}
+/* Right side */
+
+.sec-main2-right {
+    width: 50%;
+    padding-top: 15px;
+}
+
+.reality-list {
+    list-style: none;
+    padding: 0;
     margin: 0;
-    overflow-x: hidden;
 }
 
-img,
-svg,
-video {
-    max-width: 100%;
+.reality-list li {
+    position: relative;
+    padding-left: 42px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #171b2b;
 }
 
-/* =====================================
-   TABLET AND SMALL LAPTOP
-===================================== */
+.reality-list li::before {
+    content: "×";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 17px;
+    height: 17px;
+    border: 1px solid #cf5148;
+    border-radius: 50%;
+    color: #cf5148;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
 
-@media (max-width: 1100px) {
+.reality-footer {
+    border-top: 1px solid #eadfdd;
+    padding-top: 25px;
+    margin-top: 30px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #c94b40;
+}
 
+.reality-footer span {
+    margin-right: 8px;
+    font-size: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
     .sec-main2 {
-        padding-left: 6%;
-        padding-right: 6%;
-        gap: 35px;
-    }
-
-    .sec-main2-left,
-    .sec-main2-right {
-        width: 50%;
-        min-width: 0;
-    }
-
-    .performance-container {
-        grid-template-columns: minmax(250px, 300px) minmax(0, 1fr);
-        gap: 25px;
-    }
-
-    .performance-panel {
-        padding: 25px;
-    }
-
-    .performance-cards {
-        gap: 14px;
-    }
-}
-
-/* =====================================
-   TABLET
-===================================== */
-
-@media (max-width: 900px) {
-
-    .Frst-title {
-        font-size: clamp(40px, 7vw, 58px);
-        padding: 65px 5% 0;
-        line-height: 1.08;
-    }
-
-    .FrstP {
-        font-size: 19px;
-        line-height: 1.4;
-        padding: 0 6% 35px;
-    }
-
-    .sec-main2 {
-        min-height: auto;
         flex-direction: column;
-        align-items: stretch;
-        padding: 55px 7%;
-        gap: 45px;
+        align-items: flex-start;
+        padding: 45px 7%;
+        gap: 35px;
     }
 
     .sec-main2-left,
@@ -86,338 +271,619 @@ video {
         width: 100%;
     }
 
-    .sec-main2-left {
-        max-width: 700px;
-    }
-
-    .sec-main2-right {
-        padding-top: 0;
+    .scnd-title {
+        font-size: 28px;
     }
 
     .analytics-card {
-        max-width: calc(100% - 35px);
+        margin-left: 15px;
+        margin-bottom: 20px;
     }
 
-    .growth-section,
-    .funnel-section {
-        padding-left: 6%;
-        padding-right: 6%;
+    .reality-list li {
+        font-size: 13px;
+    }
+}
+
+/* Main Section */
+
+.growth-section {
+    width: 100%;
+    min-height: 600px;
+    background-color: #ffffff;
+    padding: 65px 8%;
+    box-sizing: border-box;
+}
+
+/* Heading */
+
+.growth-heading {
+    text-align: center;
+    background-color:#ffffff;
+}
+
+.growth-label {
+    color: #b93e38;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4p ;
+    background-color:#ffffff;
+}
+
+.growth-heading h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: #171717;
+    margin-top: 15px;
+    background-color:#ffffff;
+}
+
+.growth-heading h1 span {
+    color: #bd3835;
+}
+
+/* Four Growth Columns */
+
+.growth-container {
+    max-width: 1180px;
+    margin: 70px auto 0;
+    position: relative;
+
+    background-color:#ffffff;
+}
+
+.growth-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    position: relative;
+    background-color:#ffffff;
+}
+
+.growth-line {
+    position: absolute;
+    top: 28px;
+    left: 3%;
+    width: 94%;
+    height: 1px;
+    background-color: #d8d8d8;
+}
+
+/* Individual Items */
+
+.growth-item {
+    position: relative;
+    z-index: 1;
+    background-color:#ffffff;
+}
+
+.growth-icon {
+    width: 56px;
+    height: 56px;
+    border: 1px solid #dedede;
+    border-radius: 16px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #bd3935;
+    font-size: 21px;
+    margin-bottom: 23px;
+}
+
+.growth-icon .number {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #bd3935;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.growth-item h3 {
+    font-size: 16px;
+    font-weight: 750;
+    color: #252525;
+    margin-bottom: 10px;
+    background-color:#ffffff;
+}
+
+.growth-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    margin: 0;
+    background-color:#ffffff;
+}
+
+/* Button */
+
+.growth-button {
+    text-align: center;
+    margin-top: 65px;
+    background-color:#ffffff;
+}
+
+.growth-button button {
+    background-color: #c73530;
+    color: white;
+    border: none;
+    padding: 17px 37px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.growth-button button:hover {
+    background-color: #a92925;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .growth-section {
+        padding: 50px 7%;
+    }
+
+    .growth-heading h1 {
+        font-size: 29px;
     }
 
     .growth-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px 25px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
     }
 
-    .growth-line,
+    .growth-line {
+        display: none;
+    }
+
+    .growth-item h3 {
+        font-size: 14px;
+    }
+
+    .growth-item p {
+        font-size: 13px;
+    }
+
+    .growth-button {
+        margin-top: 45px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .growth-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .growth-heading h1 {
+        font-size: 25px;
+    }
+}
+
+/* Funnel Section */
+
+.funnel-section {
+    width: 100%;
+    min-height: 550px;
+    background-color: rgb(249,249,249);
+    padding: 65px 8%;
+    box-sizing: border-box;
+}
+
+/* Heading */
+
+.funnel-heading {
+    text-align: center;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-heading > span {
+    color: #bd3935;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-heading h1 {
+    color: #171717;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-top: 16px;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-heading h1 span {
+    color: #bd3935;
+     background-color: rgb(249,249,249);
+}
+
+/* Funnel Container */
+
+.funnel-container {
+    max-width: 1185px;
+    margin: 70px auto 0;
+    position: relative;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+     background-color: rgb(249,249,249);
+}
+
+/* Connecting Line */
+
+.funnel-line {
+    position: absolute;
+    top: 28px;
+    left: 2%;
+    width: 96%;
+    height: 1px;
+     background-color: rgb(249,249,249);
+}
+
+/* Funnel Items */
+
+.funnel-item {
+    position: relative;
+    z-index: 1;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-icon {
+    width: 56px;
+    height: 56px;
+    background-color: #fff;
+    border: 1px solid #dedede;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #bd3935;
+    font-size: 22px;
+    margin-bottom: 26px;
+}
+
+.funnel-icon span {
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    width: 24px;
+    height: 24px;
+    background-color: #bd3935;
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+/* Text Content */
+
+.funnel-item small {
+    display: block;
+    color: #bd3935;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 9px;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-item h3 {
+    color: #222;
+    font-size: 17px;
+    font-weight: 750;
+    margin-bottom: 10px;
+     background-color: rgb(249,249,249);
+}
+
+.funnel-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+     background-color: rgb(249,249,249);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .funnel-section {
+        padding: 50px 7%;
+    }
+
+    .funnel-heading h1 {
+        font-size: 30px;
+    }
+
+    .funnel-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
     .funnel-line {
         display: none;
     }
 
-    .funnel-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 35px 25px;
-    }
-
-    .performance-section {
-        min-height: auto;
-        padding: 65px 6%;
-    }
-
-    .performance-container {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .module-sidebar {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .performance-panel {
-        min-height: auto;
-    }
-}
-
-/* =====================================
-   MOBILE
-===================================== */
-
-@media (max-width: 600px) {
-
-    .Frst-title {
-        font-size: clamp(32px, 9vw, 44px);
-        padding: 48px 18px 0;
-        line-height: 1.12;
-    }
-
-    #fstt-title2 {
-        letter-spacing: 1px;
-    }
-
-    .FrstP {
-        font-size: 16px;
-        line-height: 1.5;
-        padding: 0 20px 28px;
-    }
-
-    .fst-buttn {
-        width: min(200px, 85%);
-        height: 50px;
-        font-size: 15px;
-    }
-
-    /* Second section */
-
-    .sec-main2 {
-        padding: 42px 20px;
-        gap: 35px;
-    }
-
-    .scnd-title {
-        font-size: clamp(27px, 7.5vw, 36px);
-        line-height: 1.15;
-    }
-
-    .scnd-prgh1 {
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    /* Analytics card */
-
-    .analytics-card {
-        width: min(285px, calc(100% - 25px));
-        min-height: 225px;
-        margin-left: 8px;
-    }
-
-    .cart-box {
-        right: -12px;
-        top: 15px;
-        padding: 9px;
-    }
-
-    .cart-box h2 {
-        font-size: 18px;
-    }
-
-    .traffic-box {
-        left: -8px;
-        bottom: 22px;
-        max-width: 135px;
-    }
-
-    .analytics-info {
-        padding: 15px 0;
-    }
-
-    .analytics-info h1 {
-        font-size: 25px;
-    }
-
-    .analytics-bottom {
-        gap: 8px;
-    }
-
-    .analytics-bottom div {
-        padding: 9px;
-        min-width: 0;
-    }
-
-    .reality-list li {
-        padding-left: 32px;
-        margin-bottom: 18px;
-        font-size: 13px;
-    }
-
-    .reality-footer {
-        line-height: 1.5;
-    }
-
-    /* Growth section */
-
-    .growth-section,
-    .funnel-section {
-        min-height: auto;
-        padding: 45px 20px;
-    }
-
-    .growth-heading h1,
-    .funnel-heading h1 {
-        font-size: clamp(27px, 7.5vw, 34px);
-        line-height: 1.18;
-    }
-
-    .growth-label,
-    .funnel-heading > span {
-        font-size: 10px;
-        letter-spacing: 2px;
-    }
-
-    .growth-container,
-    .funnel-container {
-        margin-top: 42px;
-    }
-
-    .growth-grid,
-    .funnel-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-    }
-
-    .growth-icon,
-    .funnel-icon {
-        margin-bottom: 17px;
-    }
-
-    .growth-item h3,
     .funnel-item h3 {
         font-size: 16px;
     }
 
-    .growth-item p,
     .funnel-item p {
         font-size: 13px;
-        line-height: 1.6;
+    }
+}
+
+/* PERFORMANCE SECTION */
+
+.performance-section {
+    width: 100%;
+    min-height: 850px;
+    background-color: #f3eeea;
+    padding: 80px 7%;
+    box-sizing: border-box;
+}
+
+/* HEADING */
+
+.performance-heading {
+    text-align: center;
+    margin-bottom: 75px;
+}
+
+.performance-heading h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: #202020;
+    margin: 0;
+}
+
+.performance-heading h1 span {
+    color: #bd3935;
+}
+
+.performance-heading h5 {
+    color: #bd3935;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.performance-heading p {
+    color: #555;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* MAIN CONTAINER */
+
+.performance-container {
+    max-width: 1350px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+/* LEFT SIDEBAR */
+
+.module-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.module-item {
+    min-height: 90px;
+    padding: 18px 22px;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    position: relative;
+}
+
+.module-item.active {
+    border-color: #d5d0cb;
+}
+
+.module-item.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 4px;
+    background-color: #bd3935;
+    border-radius: 5px;
+}
+
+.module-icon {
+    color: #777;
+    font-size: 27px;
+    min-width: 28px;
+    text-align: center;
+}
+
+.module-item.active .module-icon {
+    color: #bd3935;
+}
+
+.module-item h3 {
+    font-size: 18px;
+    color: #222;
+    margin: 0 0 5px;
+}
+
+.module-item p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.module-item.active p {
+    color: #bd3935;
+}
+
+/* RIGHT PANEL */
+
+.performance-panel {
+    background-color: #faf8f5;
+    border: 1px solid #d9d4cf;
+    border-radius: 20px;
+    padding: 35px;
+    min-height: 570px;
+    box-sizing: border-box;
+}
+
+/* TARGET OUTCOME */
+
+.target-outcome {
+    background-color: white;
+    border-left: 4px solid #bd3935;
+    border-radius: 0 10px 10px 0;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+}
+
+.target-outcome small {
+    font-size: 11px;
+    color: #777;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.target-outcome h3 {
+    font-size: 18px;
+    color: #222;
+    margin: 7px 0 0;
+    line-height: 1.4;
+}
+
+/* CARDS */
+
+.performance-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.performance-card {
+    background-color: white;
+    border: 1px solid #d8d5d1;
+    border-radius: 14px;
+    padding: 23px;
+    min-height: 190px;
+    box-sizing: border-box;
+}
+
+.performance-card h3 {
+    font-size: 18px;
+    color: #222;
+    margin: 0 0 12px;
+}
+
+.performance-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 65px;
+}
+
+/* MODULE LOGIC */
+
+.module-logic {
+    border-top: 1px solid #eee;
+    padding-top: 14px;
+    margin-top: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #777;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .performance-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
 
-    .growth-button {
-        margin-top: 38px;
-    }
+}
 
-    .growth-button button {
-        max-width: 100%;
-        padding: 15px 25px;
-    }
-
-    /* Performance section */
+@media (max-width: 600px) {
 
     .performance-section {
-        min-height: auto;
-        padding: 48px 18px;
-    }
-
-    .performance-heading {
-        margin-bottom: 38px;
+        padding: 50px 6%;
     }
 
     .performance-heading h1 {
-        font-size: clamp(29px, 8vw, 38px);
-        line-height: 1.15;
+        font-size: 32px;
     }
-
-    .performance-heading h5 {
-        font-size: 11px;
-        letter-spacing: 2px;
-        line-height: 1.5;
-    }
-
-    .performance-heading p {
-        font-size: 14px;
-        line-height: 1.5;
-    }
-
-    /* Sidebar */
 
     .module-sidebar {
-        grid-template-columns: 1fr;
-        gap: 10px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .module-item {
-        min-height: 75px;
-        padding: 13px 16px;
-        gap: 14px;
-    }
-
-    .module-icon {
-        font-size: 23px;
-        min-width: 25px;
+        padding: 14px;
+        min-height: 100px;
+        gap: 10px;
     }
 
     .module-item h3 {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .module-item p {
         font-size: 12px;
     }
 
-    /* Performance panel */
-
     .performance-panel {
-        padding: 16px;
-        border-radius: 15px;
-    }
-
-    .target-outcome {
-        padding: 16px;
-    }
-
-    .target-outcome h3 {
-        font-size: 16px;
+        padding: 18px;
     }
 
     .performance-cards {
         grid-template-columns: 1fr;
-        gap: 13px;
     }
 
     .performance-card {
-        min-height: auto;
-        padding: 18px;
+        min-height: 170px;
     }
 
-    .performance-card h3 {
-        font-size: 16px;
-    }
-
-    .performance-card p {
-        min-height: 0;
-        font-size: 13px;
-    }
-}
-
-/* =====================================
-   SMALL MOBILE
-===================================== */
-
-@media (max-width: 360px) {
-
-    .Frst-title {
-        font-size: 30px;
-    }
-
-    .scnd-title {
-        font-size: 26px;
-    }
-
-    .analytics-card {
-        margin-left: 0;
-    }
-
-    .analytics-bottom {
-        flex-direction: column;
-    }
-
-    .performance-panel {
-        padding: 12px;
-    }
-}
-
-/* =====================================
-   REDUCED MOTION
-===================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
 }
