@@ -269,9 +269,7 @@ const currentStage = tabs[setActive];
       <h2>The Operating System </h2>
       <p>Different Modules. One Operating System.</p>
       </div>
-    </section>
-  
-
+    
     <section  className="fist-section">
         
 
@@ -325,6 +323,7 @@ const currentStage = tabs[setActive];
     </div>
    
        </section>
+   </section>
     </>
     );
 

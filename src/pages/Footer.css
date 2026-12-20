@@ -1,0 +1,275 @@
+.ft {
+  width: 100%;
+  background: #fff;
+  padding: 40px 6% 30px;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  color: #222;
+}
+
+.ft-container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* ---------- TOP ---------- */
+
+.ft-top {
+  display: grid;
+  grid-template-columns: 1.9fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: 0 50px 60px;
+}
+
+/* brand column */
+
+.ft-logo {
+  margin: 0 0 28px;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 4px;
+  color: #111;
+}
+
+.ft-logo span {
+  color: #ef5b57;
+}
+
+.ft-who {
+  margin: 0 0 22px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #222;
+}
+
+.ft-about {
+  max-width: 410px;
+  margin: 0 0 28px;
+  font-size: 14px;
+  line-height: 1.7;
+  letter-spacing: 0.6px;
+  color: #444;
+}
+
+.ft-social {
+  display: flex;
+  gap: 14px;
+}
+
+.ft-social a {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: #111;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.ft-social a:hover {
+  color: #ef5b57;
+  transform: translateY(-3px);
+}
+
+/* link columns */
+
+.ft-col h4 {
+  margin: 0 0 28px;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.ft-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ft-col li {
+  margin-bottom: 17px;
+}
+
+.ft-col li a {
+  font-size: 15px;
+  letter-spacing: 0.6px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.ft-col li a:hover {
+  color: #ef5b57;
+}
+
+/* ---------- BOTTOM ---------- */
+
+.ft-bottom {
+  border-top: 1px solid #e6e6e6;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.ft-badges {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 38px;
+}
+
+.ft-badge {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.ft-badge:hover {
+  transform: translateY(-3px);
+}
+
+/* badge 1: lavender pill */
+
+.ft-badge-pill {
+  gap: 8px;
+  padding: 13px 16px;
+  background: #e8d9f7;
+  border: 2px solid #111;
+  border-radius: 40px;
+  box-shadow: 0 3px 0 #111;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111;
+}
+
+.ft-star {
+  font-size: 13px;
+}
+
+/* badge 2: dark */
+
+.ft-badge-dark {
+  gap: 10px;
+  padding: 9px 12px;
+  height: 44px;
+  box-sizing: border-box;
+  background: #0b0b0d;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.ft-dark-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #2a7bff, #1ec8ff);
+}
+
+.ft-check {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* badge 3: light */
+
+.ft-badge-light {
+  gap: 10px;
+  padding: 7px 14px 7px 8px;
+  height: 44px;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 6px;
+  color: #111;
+}
+
+.ft-light-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #ff9a62, #ef5b57);
+  color: #fff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* two-line text used by badge 2 and 3 */
+
+.ft-badge-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.ft-badge-text small {
+  font-size: 6.5px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  opacity: 0.75;
+}
+
+.ft-badge-text strong {
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.ft-copy {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  color: #444;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1100px) {
+  .ft-top {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 20px 50px;
+    gap: 45px 30px;
+  }
+
+  .ft-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .ft {
+    padding: 40px 6% 25px;
+  }
+
+  .ft-top {
+    grid-template-columns: 1fr;
+    padding: 0 0 40px;
+    gap: 35px;
+  }
+
+  .ft-col h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .ft-badges {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
