@@ -1,5 +1,7 @@
 
 import Home from "./pages/Home";
+// import Practice1 from "./pages/Practice1";
+import Practice1 from "./pages/Practice1";
 
 import "./App.css";
 
@@ -11,7 +13,8 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
-          
+          {/* <Route path="/home" element={<Practice1/>}/> */}
+          <Route path="/page" element={<Practice1/>}/>
         </Routes>
       </BrowserRouter>
     </>

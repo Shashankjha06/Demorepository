@@ -12,6 +12,7 @@ import Navbar from './Navbar';
 import './Home.css'
 import KpiOwnership from './KpiOwnership';
 import Footer from './Footer';
+import Practice1 from './Practice1';
 function Home(){
 
 let option = ["hi-tech", "sumsung", "India"];
@@ -279,12 +280,13 @@ let option = ["hi-tech", "sumsung", "India"];
 
 </section>
        {/* <Component/> */}       
-       <Framework/>
+       <Practice1/>
        <Practice/>
        <Masterclass/>
        <GrowthStages/>
        <KpiOwnership/>
        <Footer/>
+       
         </>
     );
 }
