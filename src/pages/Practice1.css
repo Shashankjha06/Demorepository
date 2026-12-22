@@ -367,32 +367,114 @@
   right: -90px;
 }
 
-/* RESPONSIVE */
+
+/* RESPONSIVE - TABLET */
 @media (max-width: 1024px) {
   .box-model {
     flex-direction: column;
-    gap: 60px;
+    gap: 40px;
   }
 
   .left-column,
   .right-box1 {
     width: 100%;
-    padding-top: 0;
+  }
+
+  .right-box1 {
+    padding-top: 20px;
   }
 }
 
+/* RESPONSIVE - MOBILE */
 @media (max-width: 520px) {
+
   .practice-section {
     padding: 30px 15px;
+    overflow: hidden;
   }
 
   .main-heading {
     font-size: 32px;
   }
 
-  .venn-diagram {
-    transform: scale(0.72);
-    transform-origin: top center;
-    margin-bottom: -100px;
+  .left-column {
+    width: 100%;
   }
+
+  /* RIGHT SIDE */
+  .right-box1 {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+  }
+
+  .venn-diagram {
+    width: 480px;
+    height: 460px;
+    flex-shrink: 0;
+
+    transform: scale(0.65);
+    transform-origin: top center;
+
+    margin-bottom: -160px;
+  }
+
+  /* CIRCLES */
+  .circle {
+    width: 245px;
+    height: 245px;
+  }
+
+  .circle h2 {
+    font-size: 25px;
+  }
+
+  /* CENTER CIRCLE */
+  .center-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .center-circle h1 {
+    font-size: 42px;
+  }
+
+  /* PERCENTAGES */
+  .percentage {
+    font-size: 14px;
+  }
+
+  /* IMPACT CARDS */
+  .impact-card {
+    width: 190px;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .impact-card h3 {
+    font-size: 12px;
+  }
+
+  .impact-card h4 {
+    font-size: 9px;
+  }
+
+  .impact-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+
+  .venn-diagram {
+    transform: scale(0.55);
+    margin-bottom: -205px;
+  }
+
 }
